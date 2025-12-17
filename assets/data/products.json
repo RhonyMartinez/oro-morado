@@ -32,31 +32,26 @@
   {
     "name": "Smoothie",
     "description": "Prueba un delicioso y refrescante smoothie de frutos rojos o de banano.",
-    "image": "assets/img/productos/smoothies.jpg"
+    "image": "assets/img/productos/smoothieBanano.jpg"
   },
   {
-    "name": "Pulpa de Açaí",
+    "name": "Mermelada de Açaí",
     "description": "Pulpa congelada 100% natural por porciones (semanario), kilo o libra.",
-    "image": "assets/img/productos/semanario.jpg"
+    "image": "assets/img/productos/mermeladaAsai.jpg"
   },
   {
     "name": "Vino de Açaí",
     "description": "Botella de vino de 750ml o 275ml, ideal para compartir con tus amigos.",
-    "image": "assets/img/productos/pulpaLibra.jpg"
+    "image": "assets/img/productos/vinoPequeño.jpg"
   },
   {
     "name": "Açaí liofilizado: 100g",
     "description": "Todos los beneficios del açaí en polvo.",
-    "image": "assets/img/productos/pulpaLibra.jpg"
+    "image": "assets/img/productos/liofilizado.jpg"
   },
   {
     "name": "Bases",
     "description": "Pruébalas en nuestro dos sabores, açaí y arazá, y en tres presentaciones diferentes.",
-    "image": "assets/img/productos/pulpaLibra.jpg"
-  },
-  {
-    "name": "Toppings",
-    "description": "Adiciona perfectos y saludables complementos a tus bases.",
-    "image": "assets/img/productos/pulpaLibra.jpg"
+    "image": "assets/img/productos/base7oz.jpg"
   }
 ]
